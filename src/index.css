@@ -5,3 +5,62 @@
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
+
+/* Print styles for elegant clinical triage reports */
+@media print {
+  body {
+    background: white !important;
+    color: #0f172a !important;
+    font-size: 11pt !important;
+  }
+
+  #app_top_bar,
+  #app_header,
+  #emergency_banner,
+  #app_disclaimer,
+  #global_footer,
+  .no-print {
+    display: none !important;
+  }
+
+  #main_workspace {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  #tab_analyze_container {
+    display: block !important;
+  }
+
+  .print-full-width {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: 1 1 100% !important;
+  }
+
+  /* Style results elegantly for printing */
+  .bg-white {
+    background: white !important;
+    border-color: #e2e8f0 !important;
+    box-shadow: none !important;
+    page-break-inside: avoid !important;
+  }
+
+  .bg-slate-900 {
+    background: #0f172a !important;
+    color: white !important;
+    box-shadow: none !important;
+    page-break-inside: avoid !important;
+  }
+
+  .text-slate-400, .text-slate-500 {
+    color: #475569 !important;
+  }
+
+  /* Avoid cutting cards in half */
+  div, p, h3, h4 {
+    page-break-inside: avoid !important;
+  }
+}
