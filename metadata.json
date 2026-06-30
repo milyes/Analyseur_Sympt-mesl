@@ -1,0 +1,6 @@
+{
+  "name": "Analyseur de Symptômes Médicaux",
+  "description": "Analyseur intelligent de symptômes médicaux avec mode IA en ligne (Gemini) et mode hors-ligne local de secours.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
